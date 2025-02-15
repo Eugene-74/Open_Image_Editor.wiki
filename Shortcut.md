@@ -1,6 +1,3 @@
-
-# Raccourcis Clavier
-
 ### Navigation
 
 - **⬅️ Left Arrow** : Image précédente  
